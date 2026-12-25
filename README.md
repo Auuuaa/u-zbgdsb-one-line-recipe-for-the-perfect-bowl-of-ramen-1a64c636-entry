@@ -4,9 +4,25 @@
 [![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/Auuuaa/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636-entry/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
 [![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/Auuuaa/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636-entry/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
 
-Warm bowl; whisk 2 tbsp miso, 1 tbsp soy, 1 tsp sesame oil, grated garlic; add 2 cups chicken stock simmered 10 min with ginger, fresh ramen boiled 90 sec, a 6 1/2-min egg, scallion, nori, chili oil.
+## The recipe
 
-A single 199-character sentence: the tare (miso, soy, sesame oil, garlic) is whisked straight into a pre-warmed bowl so the broth stays hot and seasons evenly, the chicken stock is simmered with ginger, fresh noodles get exactly 90 seconds, and the bowl is finished with a jammy 6 1/2-minute egg, scallion, nori and chili oil.
+> Warm the bowl, add 2 tbsp tare and 300 ml broth at 85°C, drop 120 g noodles for exactly 90 seconds, then top with a 6½-minute egg, scallion, nori, and 1 tsp chili oil before slurping hot.
+
+## Why it works
+
+A warmed bowl keeps the broth from shedding heat on contact, so the fat stays
+liquid and aromatic instead of congealing. Putting the tare in first, under
+broth held at 85°C rather than a rolling boil, seasons evenly without
+scorching its delicate aromatics or clouding the soup. The strict 90-second
+noodle timing is the heart of the line: fresh ramen noodles pass from springy
+to swollen and soft in well under a minute, so a hard number beats "cook
+until done". The 6½-minute egg gives a jammy, just-set yolk that enriches
+the broth as it breaks, while scallion and nori add freshness and umami at
+the surface. A final teaspoon of chili oil blooms in the hot broth and
+perfumes every slurp, which is also why the line ends on eating immediately:
+ramen is a race against cooling and noodle swell, and the recipe wins it by
+sequencing heat, seasoning, timing, and toppings in the order a cook
+actually moves.
 
 ## Run
 
@@ -14,4 +30,7 @@ A single 199-character sentence: the tare (miso, soy, sesame oil, garlic) is whi
 node main.ts
 ```
 
-This prints the line and writes it (plus a trailing newline) to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` when that variable is set, otherwise next to `main.ts`. The script validates that the entry is exactly one line, one sentence, and at most 200 characters.
+This prints the one-line recipe and writes it to `entry.txt` in
+`$MAKEFUN_OUTPUT_DIR` when set, otherwise beside `main.ts`. The script
+validates that the entry is a single line, a single sentence, and at most
+200 characters before printing it.
